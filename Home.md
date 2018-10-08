@@ -10,4 +10,23 @@ Takes a couple of pictures trying to "find" anything resembling a NumberPlate wh
 
 - Python3
 - Pip3
-- 
+- netifaces
+- requests
+- pillow
+
+## Installation
+
+Purge the Raspberry Pi of any unwanted software
+    
+    sudo apt-get purge wolfram-engine
+    sudo apt-get purge libreoffice*
+    sudo apt-get clean
+    sudo apt-get autoremove
+
+_It should be noted that the Raspberry Pi used was running stock Raspbian_
+
+    sudo apt install python3
+    sudo apt install python3-pip
+    sudo pip3 install netifaces requests pillow
+
+    
