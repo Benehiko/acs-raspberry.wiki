@@ -16,6 +16,8 @@ Takes a couple of pictures trying to "find" anything resembling a NumberPlate wh
 
 ## Installation
 
+**It should be noted that the Raspberry Pi used was running stock Raspbian**
+
 Purge the Raspberry Pi of any unwanted software
     
     sudo apt-get purge wolfram-engine
@@ -23,10 +25,32 @@ Purge the Raspberry Pi of any unwanted software
     sudo apt-get clean
     sudo apt-get autoremove
 
-_It should be noted that the Raspberry Pi used was running stock Raspbian_
+_No Graphical User Interface is required for this software to be functional - except for debugging and using some command line parameters_
+
+[More purging here](https://project.altservice.com/issues/418)
+
+[..And here](https://raspberrypi.stackexchange.com/questions/50247/how-do-i-remove-python-games-from-raspbian#50251)
+
+_As a pre-caution, if the software complains and for some reason Raspbian didn't come with python, python3 or numpy, use the following_
 
     sudo apt install python3
     sudo apt install python3-pip
-    sudo pip3 install netifaces requests pillow
+    sudo pip3 install numpy
+
+_Actual Installation_
+
+    sudo pip3 install netifaces requests pillow opencv-python
+
+_Enable PiCam v2_
+
+    sudo apt-get update
+    sudo apt-get upgrade
+    sudo raspi-config
+
+then select "enable" and run a test
+
+    raspistill -v -o test.jpg
+
+[Source](https://www.raspberrypi.org/documentation/configuration/camera.md)
 
     
