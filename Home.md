@@ -8,11 +8,19 @@ Takes a couple of pictures trying to "find" anything resembling a NumberPlate wh
 
 ## Pre-requisits
 
+Apt Debian packages:
+
 - Python3
 - Pip3
+- python-opencv
+
+Python3 packages:
+
 - netifaces
 - requests
 - pillow
+- opencv-python
+- imutils
 
 ## Installation
 
@@ -29,7 +37,7 @@ _No Graphical User Interface is required for this software to be functional - ex
 
 [More purging here](https://project.altservice.com/issues/418)
 
-[..And here](https://raspberrypi.stackexchange.com/questions/50247/how-do-i-remove-python-games-from-raspbian#50251)
+[... And here](https://raspberrypi.stackexchange.com/questions/50247/how-do-i-remove-python-games-from-raspbian#50251)
 
 _As a pre-caution, if the software complains and for some reason Raspbian didn't come with python, python3 or numpy, use the following_
 
@@ -38,8 +46,15 @@ _As a pre-caution, if the software complains and for some reason Raspbian didn't
     sudo pip3 install numpy
 
 _Actual Installation_
+    
+    sudo apt install libatlas-base-dev libjasper-dev libqtgui4 python3-pyqt5 qt4-default libjpeg8-dev libtiff4-dev libjasper-dev libpng12-dev
+    sudo pip3 install netifaces requests pillow opencv-python imutils
+ 
+**For gstbase error** 
 
-    sudo pip3 install netifaces requests pillow opencv-python
+[gstreamer](https://packages.debian.org/wheezy-backports/gstreamer1.0-plugins-base-apps)
+
+    sudo apt install gstreamer1.0-x
 
 _Enable PiCam v2_
 
